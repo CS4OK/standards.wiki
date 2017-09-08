@@ -1,0 +1,1 @@
+![](http://sde.ok.gov/sde/media/22242)
