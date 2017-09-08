@@ -1,1 +1,1 @@
-![](http://sde.ok.gov/sde/media/22242)
+![](http://sde.ok.gov/sde/sites/ok.gov.sde/files/OSDE%20Logo%20Horizontal%20600%20Full%20Color.png)
