@@ -15,7 +15,8 @@ Throughout this undertaking, the CS Exec Team will be helping to guide and coord
 
 ## CS Standards Co-Chairs
 Additionally, the work of the Standards Committee is led by co-chairs from K-12 and Higher Education. Their expertise and experience in the world of Computer Science and Computer Science education are invaluable to the process. 
+
 |Name|Organization|Title|Email|
 |---|---|---|---|
-|Dr. Deborah Trytten|University of Oklahoma| President’s Associates Presidential Professor and Associate Professor of Computer Science and Adjunct Associate Professor of Womens’ and Gender Studies |dtrytten@ou.edu|
-| Hallie Hughes | Durant Public Schools |Director of Secondary Curriculum| hallie.hughes@durantisd.org|
+|Dr. Deborah Trytten|University of Oklahoma| Associate Professor of Computer Science and Adjunct Associate Professor of Womens’ and Gender Studies |dtrytten@ou.edu|
+|Hallie Hughes | Durant Public Schools |Director of Secondary Curriculum| hallie.hughes@durantisd.org|
