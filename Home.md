@@ -18,5 +18,5 @@ Additionally, the work of the Standards Committee is led by co-chairs from K-12 
 
 |Name|Organization|Title|Email|
 |---|---|---|---|
-|Dr. Deborah Trytten|University of Oklahoma| Associate Professor of Computer Science and Adjunct Associate Professor of Womens’ and Gender Studies |dtrytten@ou.edu|
+|Dr. Deborah Trytten|University of Oklahoma| Computer Science Professor |dtrytten@ou.edu|
 |Hallie Hughes | Durant Public Schools |Director of Secondary Curriculum| hallie.hughes@durantisd.org|
