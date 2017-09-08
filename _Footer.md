@@ -1,0 +1,1 @@
+Please note, while this repository is public and represents a monumental effort to create a transparent standards development process for the new Oklahoma Academic Standards for Computer Science, please respect the process and provide constructive feedback only.
